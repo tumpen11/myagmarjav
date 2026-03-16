@@ -10,3 +10,17 @@ Git, GitHub, repository, clone, commit, push, pull, remote repository, local rep
 3. 	 болон  ашиглах
 4. 	Өөрчлөлтүүдийг GitHub руу  ашиглан илгээх
 5. 	GitHub дээрх шинэ өөрчлөлтийг  ашиглан татах
+6. 	Энэхүү лабораторийн ажлыг хийсний дараа оюутан дараах чадваруудыг эзэмшинэ.
+
+1. GitHub repository-г локаль компьютерт clone хийх
+2. Локаль repository дээр файл еерчлех
+3. git add 6onон git commit ашиглах
+4. Өерчлелтуудийг GitHub рyy git push ашиглан илгээх
+5. GitHub дээрх шинэ оорчлолтийг git pull ашиглан татах
+
+## 4. Хэрэглэх программ хангамж
+· Git
+. Git Bash
+
+. GitHub account
+Интернэт холболт
