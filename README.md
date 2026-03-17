@@ -26,3 +26,6 @@ Git, GitHub, repository, clone, commit, push, pull, remote repository, local rep
 Интернэт холболт
 
 feature-readme branch nemlee
+minii medeeelel 
+mygmarjav
+software engineer 2
